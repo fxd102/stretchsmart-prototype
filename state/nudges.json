@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-11-13",
-      "time": "2026-11-13T08:03:24.172903-05:00",
-      "exercise": "Ankle Band Strengthening",
-      "exercise_index": 236
-    },
-    {
       "date": "2026-11-14",
       "time": "2026-11-14T08:04:28.199299-05:00",
       "exercise": "Glute-Focused Squat",
@@ -89,6 +83,12 @@
       "time": "2026-11-27T08:06:40.348483-05:00",
       "exercise": "Tortoise and Crane",
       "exercise_index": 250
+    },
+    {
+      "date": "2026-11-28",
+      "time": "2026-11-28T08:07:27.456469-05:00",
+      "exercise": "Gentle Neck Nod",
+      "exercise_index": 0
     }
   ]
 }
