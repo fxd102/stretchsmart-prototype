@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-11-18",
-      "time": "2026-11-18T08:08:08.631412-05:00",
-      "exercise": "Resistance Band Overhead Press",
-      "exercise_index": 241
-    },
-    {
       "date": "2026-11-19",
       "time": "2026-11-19T08:09:11.521635-05:00",
       "exercise": "Suitcase Carry",
@@ -89,6 +83,12 @@
       "time": "2026-12-02T08:00:59.338963-05:00",
       "exercise": "Upper Trap Stretch",
       "exercise_index": 4
+    },
+    {
+      "date": "2026-12-03",
+      "time": "2026-12-03T08:01:45.181597-05:00",
+      "exercise": "Levator Scapulae Stretch",
+      "exercise_index": 5
     }
   ]
 }
