@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-11-20",
-      "time": "2026-11-20T08:00:06.809500-05:00",
-      "exercise": "Quadruped Thoracic Rotation",
-      "exercise_index": 243
-    },
-    {
       "date": "2026-11-21",
       "time": "2026-11-21T08:01:02.340790-05:00",
       "exercise": "Band-Assisted Squat",
@@ -89,6 +83,12 @@
       "time": "2026-12-04T08:00:38.804086-05:00",
       "exercise": "Neck CARs",
       "exercise_index": 6
+    },
+    {
+      "date": "2026-12-05",
+      "time": "2026-12-05T08:01:31.557084-05:00",
+      "exercise": "Isometric Neck Strengthening",
+      "exercise_index": 7
     }
   ]
 }
