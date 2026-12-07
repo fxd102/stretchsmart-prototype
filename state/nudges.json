@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-11-22",
-      "time": "2026-11-22T08:01:54.426289-05:00",
-      "exercise": "Standing Pec Minor Stretch",
-      "exercise_index": 245
-    },
-    {
       "date": "2026-11-23",
       "time": "2026-11-23T08:03:00.058496-05:00",
       "exercise": "Dead Hang",
@@ -89,6 +83,12 @@
       "time": "2026-12-06T08:02:25.709492-05:00",
       "exercise": "Neck Flexor Strengthening",
       "exercise_index": 8
+    },
+    {
+      "date": "2026-12-07",
+      "time": "2026-12-07T08:03:24.587138-05:00",
+      "exercise": "Suboccipital Release",
+      "exercise_index": 9
     }
   ]
 }
