@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-11-24",
-      "time": "2026-11-24T08:04:02.229483-05:00",
-      "exercise": "Lateral Lunge",
-      "exercise_index": 247
-    },
-    {
       "date": "2026-11-25",
       "time": "2026-11-25T08:04:43.541192-05:00",
       "exercise": "Plank to Downward Dog",
@@ -89,6 +83,12 @@
       "time": "2026-12-08T08:04:19.460146-05:00",
       "exercise": "Shoulder Shrug Release",
       "exercise_index": 10
+    },
+    {
+      "date": "2026-12-09",
+      "time": "2026-12-09T08:05:14.656912-05:00",
+      "exercise": "Shoulder Rolls",
+      "exercise_index": 11
     }
   ]
 }
