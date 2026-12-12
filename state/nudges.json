@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-11-27",
-      "time": "2026-11-27T08:06:40.348483-05:00",
-      "exercise": "Tortoise and Crane",
-      "exercise_index": 250
-    },
-    {
       "date": "2026-11-28",
       "time": "2026-11-28T08:07:27.456469-05:00",
       "exercise": "Gentle Neck Nod",
@@ -89,6 +83,12 @@
       "time": "2026-12-11T08:07:07.176051-05:00",
       "exercise": "Cross-Body Shoulder Stretch",
       "exercise_index": 13
+    },
+    {
+      "date": "2026-12-12",
+      "time": "2026-12-12T08:07:59.046810-05:00",
+      "exercise": "Overhead Reach",
+      "exercise_index": 14
     }
   ]
 }
