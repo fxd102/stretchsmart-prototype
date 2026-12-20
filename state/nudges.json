@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-05",
-      "time": "2026-12-05T08:01:31.557084-05:00",
-      "exercise": "Isometric Neck Strengthening",
-      "exercise_index": 7
-    },
-    {
       "date": "2026-12-06",
       "time": "2026-12-06T08:02:25.709492-05:00",
       "exercise": "Neck Flexor Strengthening",
@@ -89,6 +83,12 @@
       "time": "2026-12-19T08:04:39.483472-05:00",
       "exercise": "Shoulder Flexion with Dowel",
       "exercise_index": 21
+    },
+    {
+      "date": "2026-12-20",
+      "time": "2026-12-20T08:05:36.630600-05:00",
+      "exercise": "Scapular Squeeze",
+      "exercise_index": 22
     }
   ]
 }
