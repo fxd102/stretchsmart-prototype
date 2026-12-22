@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-07",
-      "time": "2026-12-07T08:03:24.587138-05:00",
-      "exercise": "Suboccipital Release",
-      "exercise_index": 9
-    },
-    {
       "date": "2026-12-08",
       "time": "2026-12-08T08:04:19.460146-05:00",
       "exercise": "Shoulder Shrug Release",
@@ -89,6 +83,12 @@
       "time": "2026-12-21T08:07:00.368845-05:00",
       "exercise": "Thoracic Extension",
       "exercise_index": 23
+    },
+    {
+      "date": "2026-12-22",
+      "time": "2026-12-22T08:07:33.598344-05:00",
+      "exercise": "Thoracic Rotation",
+      "exercise_index": 24
     }
   ]
 }
