@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-08",
-      "time": "2026-12-08T08:04:19.460146-05:00",
-      "exercise": "Shoulder Shrug Release",
-      "exercise_index": 10
-    },
-    {
       "date": "2026-12-09",
       "time": "2026-12-09T08:05:14.656912-05:00",
       "exercise": "Shoulder Rolls",
@@ -89,6 +83,12 @@
       "time": "2026-12-22T08:07:33.598344-05:00",
       "exercise": "Thoracic Rotation",
       "exercise_index": 24
+    },
+    {
+      "date": "2026-12-23",
+      "time": "2026-12-23T08:08:37.336710-05:00",
+      "exercise": "Cat-Cow",
+      "exercise_index": 25
     }
   ]
 }
