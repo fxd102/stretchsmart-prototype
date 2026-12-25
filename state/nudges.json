@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-10",
-      "time": "2026-12-10T08:06:20.827613-05:00",
-      "exercise": "Arm Circles",
-      "exercise_index": 12
-    },
-    {
       "date": "2026-12-11",
       "time": "2026-12-11T08:07:07.176051-05:00",
       "exercise": "Cross-Body Shoulder Stretch",
@@ -89,6 +83,12 @@
       "time": "2026-12-24T08:09:21.712573-05:00",
       "exercise": "Foam Roller Thoracic Extension",
       "exercise_index": 26
+    },
+    {
+      "date": "2026-12-25",
+      "time": "2026-12-25T08:00:12.073451-05:00",
+      "exercise": "Thread the Needle",
+      "exercise_index": 27
     }
   ]
 }
