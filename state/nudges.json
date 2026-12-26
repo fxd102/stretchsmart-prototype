@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-11",
-      "time": "2026-12-11T08:07:07.176051-05:00",
-      "exercise": "Cross-Body Shoulder Stretch",
-      "exercise_index": 13
-    },
-    {
       "date": "2026-12-12",
       "time": "2026-12-12T08:07:59.046810-05:00",
       "exercise": "Overhead Reach",
@@ -89,6 +83,12 @@
       "time": "2026-12-25T08:00:12.073451-05:00",
       "exercise": "Thread the Needle",
       "exercise_index": 27
+    },
+    {
+      "date": "2026-12-26",
+      "time": "2026-12-26T08:01:05.187959-05:00",
+      "exercise": "Open Book Stretch",
+      "exercise_index": 28
     }
   ]
 }
