@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-12",
-      "time": "2026-12-12T08:07:59.046810-05:00",
-      "exercise": "Overhead Reach",
-      "exercise_index": 14
-    },
-    {
       "date": "2026-12-13",
       "time": "2026-12-13T08:08:53.305827-05:00",
       "exercise": "Shoulder CARs",
@@ -89,6 +83,12 @@
       "time": "2026-12-26T08:01:05.187959-05:00",
       "exercise": "Open Book Stretch",
       "exercise_index": 28
+    },
+    {
+      "date": "2026-12-27",
+      "time": "2026-12-27T08:00:34.212793-05:00",
+      "exercise": "Prone Y Raise",
+      "exercise_index": 29
     }
   ]
 }
