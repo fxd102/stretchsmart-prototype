@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-13",
-      "time": "2026-12-13T08:08:53.305827-05:00",
-      "exercise": "Shoulder CARs",
-      "exercise_index": 15
-    },
-    {
       "date": "2026-12-14",
       "time": "2026-12-14T08:10:04.017330-05:00",
       "exercise": "Wall Angel",
@@ -89,6 +83,12 @@
       "time": "2026-12-27T08:00:34.212793-05:00",
       "exercise": "Prone Y Raise",
       "exercise_index": 29
+    },
+    {
+      "date": "2026-12-28",
+      "time": "2026-12-28T08:01:30.941220-05:00",
+      "exercise": "Prone T Raise",
+      "exercise_index": 30
     }
   ]
 }
