@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-14",
-      "time": "2026-12-14T08:10:04.017330-05:00",
-      "exercise": "Wall Angel",
-      "exercise_index": 16
-    },
-    {
       "date": "2026-12-15",
       "time": "2026-12-15T08:00:57.012091-05:00",
       "exercise": "Doorway Chest Stretch",
@@ -89,6 +83,12 @@
       "time": "2026-12-28T08:01:30.941220-05:00",
       "exercise": "Prone T Raise",
       "exercise_index": 30
+    },
+    {
+      "date": "2026-12-29",
+      "time": "2026-12-29T08:02:25.671886-05:00",
+      "exercise": "Sphinx Pose",
+      "exercise_index": 31
     }
   ]
 }
