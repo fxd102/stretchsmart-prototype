@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-15",
-      "time": "2026-12-15T08:00:57.012091-05:00",
-      "exercise": "Doorway Chest Stretch",
-      "exercise_index": 17
-    },
-    {
       "date": "2026-12-16",
       "time": "2026-12-16T08:01:45.472955-05:00",
       "exercise": "Band Pull-Apart",
@@ -89,6 +83,12 @@
       "time": "2026-12-29T08:02:25.671886-05:00",
       "exercise": "Sphinx Pose",
       "exercise_index": 31
+    },
+    {
+      "date": "2026-12-30",
+      "time": "2026-12-30T08:03:21.151130-05:00",
+      "exercise": "Seated Twist",
+      "exercise_index": 32
     }
   ]
 }
