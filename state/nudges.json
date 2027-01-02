@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-18",
-      "time": "2026-12-18T08:03:41.776319-05:00",
-      "exercise": "Shoulder Internal Rotation Stretch",
-      "exercise_index": 20
-    },
-    {
       "date": "2026-12-19",
       "time": "2026-12-19T08:04:39.483472-05:00",
       "exercise": "Shoulder Flexion with Dowel",
@@ -89,6 +83,12 @@
       "time": "2027-01-01T08:04:59.335562-05:00",
       "exercise": "Pelvic Tilt",
       "exercise_index": 34
+    },
+    {
+      "date": "2027-01-02",
+      "time": "2027-01-02T08:05:59.700941-05:00",
+      "exercise": "Knee-to-Chest Stretch",
+      "exercise_index": 35
     }
   ]
 }
